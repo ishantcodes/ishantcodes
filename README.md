@@ -1,16 +1,19 @@
 ## Hi there 👋
+# Hi, I'm Ishant 👋
 
-<!--
-**ishantcodes/ishantcodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently learning Python and building small projects to improve my logic and problem-solving skills.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Conditional Logic
+- Dictionaries & Sets
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects Built
+- Spam Comment Detector
+- Student Grade Calculator
+- Greatest Number Finder
+- Username Validator
+
+## Current Goal
+Learning consistently and improving step by step.
